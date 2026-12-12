@@ -11,7 +11,7 @@
   2026-12-04 일정 조회 실패: The read operation timed out
   2026-12-03 일정 조회 실패: The read operation timed out
   2026-12-02 일정 조회 실패: The read operation timed out
-  2026-12-01 일정 조회 실패: Server disconnected
+  2026-12-01 일정 조회 실패: The read operation timed out
   2026-11-30 일정 조회 실패: The read operation timed out
 [2/2] 2026-12-13 경기 데이터 수집 중...
 Traceback (most recent call last):
@@ -102,7 +102,7 @@ Traceback (most recent call last):
     raise mapped_exc(message) from exc
 httpx.ReadTimeout: The read operation timed out
 [진단] httpx=0.29.0 h2=4.4.1
-[진단] runner_ip=3.41.210.138
+[진단] runner_ip=3.42.157.24
 [진단] h2: 실패 ReadTimeout The read operation timed out
 [진단] h1: 실패 ReadTimeout The read operation timed out
 [진단] kbo공식: 실패 HTTPError HTTP Error 500: Internal Server Error
